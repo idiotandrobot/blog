@@ -4,7 +4,7 @@ layout: read
 
 **2026**
 
-- **11-Dec** The Mercy of God's by James S. A. Corey
+- **11-Dec** The Mercy of Gods by James S. A. Corey
 - **03-Dec** The Last Town by Blake Crouch
 - **30-Nov** Bridge by Lauren Beukes
 - **10-Nov** Sister Svangerd and the Not Quite Dead by K. J. Parker
